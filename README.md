@@ -1,1 +1,1 @@
-# lora-based-solar-panel-characteristics-communicator
+# lora based solar panel characteristics communicator
